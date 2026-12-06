@@ -1,4 +1,4 @@
 # avi-demo
 This is my first git repository.
 <br>
-Author - Avimunnu Ganguly
+Author - Avimunnu Ganguly(avi)
